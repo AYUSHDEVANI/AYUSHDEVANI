@@ -3,6 +3,8 @@
 🚀 Final-year **B.Tech CSE** student passionate about building intelligent systems and scalable applications.  
 I love working at the intersection of **AI/ML, Generative AI, and Full-Stack Development** to solve real-world problems.  
 
+**[Explore my portfolio](https://ayush-devani.vercel.app)**
+
 ### 🔥 What I Do
 - 🤖 Build **LLM-powered apps, chatbots, and RAG systems** (LangChain, Hugging Face, Transformers)  
 - 🧠 Work on **ML/DL projects** (NLP, Computer Vision, Fraud Detection, Recommendation Systems)  
